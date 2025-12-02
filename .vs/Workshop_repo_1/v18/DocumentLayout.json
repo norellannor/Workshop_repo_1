@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anna\\OneDrive - H\u00F6gskolan Dalarna\\Dokument\\GitHub\\Workshop_repo_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA21B76E-B0D9-4673-8DBE-EEDCFFC4ACE7}|Workshop_repo_1.csproj|c:\\users\\anna\\onedrive - h\u00F6gskolan dalarna\\dokument\\github\\workshop_repo_1\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA21B76E-B0D9-4673-8DBE-EEDCFFC4ACE7}|Workshop_repo_1.csproj|solutionrelative:person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Anna\\OneDrive - H\u00F6gskolan Dalarna\\Dokument\\GitHub\\Workshop_repo_1\\Person.cs",
+              "RelativeDocumentMoniker": "Person.cs",
+              "ToolTip": "C:\\Users\\Anna\\OneDrive - H\u00F6gskolan Dalarna\\Dokument\\GitHub\\Workshop_repo_1\\Person.cs",
+              "RelativeToolTip": "Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:16:46.186Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
